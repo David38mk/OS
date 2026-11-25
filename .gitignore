@@ -8,3 +8,6 @@ __pycache__/
 
 # Word lock files
 ~$*
+
+# Linux headers copied from the oslab container for VS Code (docker/sync-headers.sh)
+.linux-headers/

@@ -1,6 +1,26 @@
 {
     "configurations": [
         {
+            "name": "Linux (oslab)",
+            "includePath": [
+                "${workspaceFolder}/.linux-headers/gcc-include",
+                "${workspaceFolder}/.linux-headers/usr-include/x86_64-linux-gnu",
+                "${workspaceFolder}/.linux-headers/usr-include",
+                "${workspaceFolder}/**"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}"
+                ]
+            },
+            "compilerPath": "",
+            "forcedInclude": [
+                "${workspaceFolder}/.linux-headers/gcc-defines.h"
+            ],
+            "cStandard": "gnu17",
+            "intelliSenseMode": "linux-gcc-x64"
+        },
+        {
             "name": "Win32",
             "includePath": [
                 "${workspaceFolder}/**"

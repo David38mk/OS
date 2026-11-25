@@ -4,7 +4,12 @@
 #include <string.h>
 #include <sys/ipc.h>
 #include <sys/shm.h>
+#include <sys/mman.h>
 #include <unistd.h>
+#include <fcntl.h>
+#include <mman-common.h>
+#include <mman.h>
+#include <mman-linux.h>
 
 #define dat_golemina 1024
 

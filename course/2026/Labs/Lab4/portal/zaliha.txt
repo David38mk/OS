@@ -1,0 +1,8 @@
+501 USB_kabel 10
+502 Slushalki 3
+503 Maska_za_telefon 20
+504 Polnach 5
+505 LED_lenta 4
+506 Tastatura 2
+507 Gluvche 6
+508 Zvuchnik 1

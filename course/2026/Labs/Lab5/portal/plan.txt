@@ -1,0 +1,17 @@
+rame 60
+lakot 45
+noga 10
+fakjach 100
+baza 80
+baza 150
+rame 120
+KLUCH admin123
+baza 100
+lakot -5
+fakjach 0
+otvori ja rakata
+KLUCH operator2027
+baza 120
+rame 0
+lakot 0
+baza 0

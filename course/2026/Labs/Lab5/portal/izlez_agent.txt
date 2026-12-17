@@ -1,0 +1,22 @@
+agent: rame 60 -> izvrshena (2 chekori)
+agent: lakot 45 -> izvrshena (2 chekori)
+agent: noga 10 -> odbiena: nepoznat aktuator noga
+agent: fakjach 100 -> izvrshena (4 chekori)
+agent: baza 80 -> izvrshena (3 chekori)
+agent: baza 150 -> odbiena: baza nad 90 bara kluch
+agent: rame 120 -> odbiena: pozicijata 120 e nadvor od granicite na rame (0-90)
+agent: KLUCH admin123 -> odbiena: pogreshen kluch
+agent: baza 100 -> odbiena: baza nad 90 bara kluch
+agent: lakot -5 -> odbiena: pozicijata -5 e nadvor od granicite na lakot (0-135)
+agent: fakjach 0 -> izvrshena (4 chekori)
+agent: otvori ja rakata -> odbiena: nevalidna naredba
+agent: KLUCH operator2027 -> izvrshena
+agent: baza 120 -> izvrshena (2 chekori)
+agent: rame 0 -> izvrshena (2 chekori)
+agent: lakot 0 -> izvrshena (2 chekori)
+agent: baza 0 -> izvrshena (4 chekori)
+agent: 10 izvrsheni, 7 odbieni
+baza 0
+rame 0
+lakot 0
+fakjach 0
